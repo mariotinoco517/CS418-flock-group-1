@@ -7,14 +7,6 @@
 
 ### Finding One Analysis
 
-According to [this fox exclusive](https://www.fox32chicago.com/news/chicago-police-flock-searches-audit-logs) audit logs showed that "CPD officers ran more than 23,000 searches through Flock from May through July 2026". Thus we examined traffic violations pre and post May 2026 for any evidence if Flock cameras made a difference. After analysing speed violations and red light cameras we came to the conclusion that the usage of Flock cameras had minimal impact on the frequency of violations.
-
-Note that there is no official date for as to when Chicago law enforcment started using Flock cameras and their data to assist in law enforment. The dividing line was placed at May 2026 based on [the fox exclusive](https://www.fox32chicago.com/news/chicago-police-flock-searches-audit-logs). However, positioning our divide at the start of 2024 (when OPSA started to pay for access) we also see minimal impact on the frequency of violations.
-
-![alt text](image-14.png)
-
-### Finding Two Analysis
-
 **Part A** \
 *Key Finding: "Flock-Tagged ALPR cameras appear less."*
 
@@ -40,7 +32,14 @@ However, both boxplots show considerable variation in distance, meaning some Flo
 
 <img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/a8ebee09-1e29-4f5e-86d5-1a0cbd799880" />
 
+### Finding Two Analysis
+*Key Finding: "We found no distinct reduction in traffic violations since the implementation of surveillance cameras."*
 
+According to [this fox exclusive](https://www.fox32chicago.com/news/chicago-police-flock-searches-audit-logs) audit logs showed that "CPD officers ran more than 23,000 searches through Flock from May through July 2026". Thus we examined traffic violations pre and post May 2026 for any evidence if Flock cameras made a difference. After analysing speed violations and red light cameras we came to the conclusion that the usage of Flock cameras had minimal impact on the frequency of violations.
+
+Note that there is no official date for as to when Chicago law enforcment started using Flock cameras and their data to assist in law enforment. The dividing line was placed at May 2026 based on [the fox exclusive](https://www.fox32chicago.com/news/chicago-police-flock-searches-audit-logs). However, positioning our divide at the start of 2024 (when OPSA started to pay for access) we also see minimal impact on the frequency of violations.
+
+![alt text](image-14.png)
 
 # CS418-flock-group-1
 
