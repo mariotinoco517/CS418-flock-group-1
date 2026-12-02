@@ -1,12 +1,11 @@
 ## Main Findings (Narrative Analysis)
 
+- Flock-Tagged ALPR cameras appear less.
+- Red-Light Cameras are generally closer to Flock-Tagged Cameras.
 - We found no distinct reduction in traffic violations since the implementation of surveillance cameras.
-- (Finding two, in one sentence.)
-- (...)
   <br>
-  (lists the findings as one-sentence bullets in a reasonable order)
 
-### (Finding one)
+### Finding One Analysis
 
 According to [this fox exclusive](https://www.fox32chicago.com/news/chicago-police-flock-searches-audit-logs) audit logs showed that "CPD officers ran more than 23,000 searches through Flock from May through July 2026". Thus we examined traffic violations pre and post May 2026 for any evidence if Flock cameras made a difference. After analysing speed violations and red light cameras we came to the conclusion that the usage of Flock cameras had minimal impact on the frequency of violations.
 
@@ -14,9 +13,34 @@ Note that there is no official date for as to when Chicago law enforcment starte
 
 ![alt text](image-14.png)
 
-### (Finding two)
+### Finding Two Analysis
 
-(...)
+**Part A** \
+*Key Finding: "Flock-Tagged ALPR cameras appear less."*
+
+This graph below shows us the geographic distribution of flock-tagged ALPR cameras, speed cameras, red-light cameras, and other ALPR cameras throughout Chicago. There are three main findings that we can take away from this:
+1. Flock-tagged ALPR cameras seem to concentrated in the mid-upper right section of the graph.
+2. Different camera types sometime overlap geograhpically.
+3. Flock-tagged ALPR cameras appear less numerous.
+
+Each red square on the graph represents a red-light camera. Each blue rectange represents a speed camera. Each black star represents a flock-tagged ALPR camera. And each grey circle represents cameras that are ALPR, but NOT attributed to flock. The count of each type of camera comes down to:
+- Red-Light Camera: 603
+- Speed Cameras: 236
+- Flock-Tagged ALPR: 99
+- Other ALPR Points: 688
+
+<img width="713" height="989" alt="image" src="https://github.com/user-attachments/assets/28b4a836-2d8a-4d77-8d4d-f845de93416f" /> \
+
+**Part B** \
+*Key Finding: "Red-Light Cameras are generally closer to Flock-Tagged Cameras."*
+
+The analysis on the graph below was done on data obtained from Part A. The boxplot anaylsis shows that Flock-tagged locations are generally closer to red-light cameras than speed cameras. The median distance to the nearest speed camera (left box) is approximately 739 meters, compared to 396.6 meters for red-light cameras (right box). This means Flock-tagged locations are typically about 342 meters closer to red-light cameras.
+
+However, both boxplots show considerable variation in distance, meaning some Flock locations are much closer to traffic cameras than others. This makes sense, if you compare what we find here to the graph from Part A. From before, we know there are rougly three times as many red-light cameras as speed cameras. And from what we can see in the graph of Part A, red squares (red-light cameras) are generally clusttered together and have much nearer proximity to black stars (flock-tagged ALPR) than the blue trianges (speed triangles). Hence, we get the result of red-light cameras generally appearing more closer to flock-tagged cameras.
+
+<img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/a8ebee09-1e29-4f5e-86d5-1a0cbd799880" />
+
+
 
 # CS418-flock-group-1
 
