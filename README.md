@@ -30,7 +30,23 @@ The analysis on the graph below was done on data obtained from Part A. The boxpl
 
 However, both boxplots show considerable variation in distance, meaning some Flock locations are much closer to traffic cameras than others. This makes sense, if you compare what we find here to the graph from Part A. From before, we know there are rougly three times as many red-light cameras as speed cameras (603 red-light cameras vs 236 speed cameras). And from what we can see in the graph of Part A, red squares (red-light cameras) are generally clusttered together and have much nearer proximity to black stars (flock-tagged ALPR) than the blue trianges (speed triangles). Hence, we get the result of red-light cameras generally appearing more closer to flock-tagged cameras.
 
-<img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/a8ebee09-1e29-4f5e-86d5-1a0cbd799880" />
+<img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/a8ebee09-1e29-4f5e-86d5-1a0cbd799880" /> \
+
+**Part C** \
+*Key Finding: "Inconclusive. The graph results are likely misleading because of the big skew in the number of red-light cameras and speed cameras."*
+
+The graph below uses the same data used in Part A and Part B. At first glance, the graph shows that areas located more than 500 meters from a Flock camera have a higher average number of speed camera violations per day, but fewer red-light camera violations per day. Namely
+- There are around 29.6 speed violations per day within 500 meters of a flock cameras, and there are around 7.6 red-light violations within 500 meters of a flock camera.
+- There are around 43.7 speed violations per day in locations where there is no presence of flock cameras within 500 meters, and there are around 5.9 red-light violations in locations where there is no presence of flock cameras within 500 meters.
+
+This might seem that the presence of a flock camera DOES have any effect on the number of violations, as location that doesn't have a flock camera within a 500-meter range seem to have a higher violation rate than without. However, I would say this would be an incorrect conclusion to come to. Why? Because look at the the graphs and data in Part A and Part B again. From those, we know that flock cameras are grouped/concentrated in only certain locations (Part A, finding (1): "Flock-tagged ALPR cameras seem to concentrated in the mid-upper right section of the graph"). Hence, the 500-meter range calculation is skewed heavely in those select location, and thus we get a biased analysis through that skewed camera placements.
+
+If, on the other hand, Flock cameras were spread out more evenly throughout the Chicago area, then we might have gotten a more accurate understanding of whether their presence has any effect on traffic violations. This would have allowed us to compare areas with and without Flock cameras more fairly, rather than having most of our data concentrated in a few specific locations.
+
+Another issue is the unequal distribution of speed and red-light cameras (603 red-light cameras vs 236 speed cameras). As we saw in Parts A and B, these cameras are not distributed evenly throughout Chicago either. This means that some areas may naturally have more recorded violations simply because they have more traffic enforcement cameras monitoring them. Consequently, the difference in average violations per day might reflect the placement of speed and red-light cameras rather than the presence or absence of Flock cameras.
+
+<img width="889" height="590" alt="image" src="https://github.com/user-attachments/assets/e0826680-7e3a-439b-92e2-aa2551627278" />
+
 
 ### Finding Two Analysis
 *Key Finding: "We found no distinct reduction in traffic violations since the implementation of surveillance cameras."*
