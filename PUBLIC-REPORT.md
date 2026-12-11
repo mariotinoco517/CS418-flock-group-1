@@ -4,7 +4,7 @@ Does the presense of flock cameras haven an impact on traffic violations? This q
 
 ![Camera Distribution](camera-distribution.png)
 
-*Figure 1: Flock cameras were less common and tended to cluster in particular areas of Chicago.*
+*Figure 1: Camera Distribution in Chicago*
 
 After looking at how these cameras were distributed across Chicago, we wanted to see if the number of traffic violation differed in areas closer to Flock cameras. We found that speed cameras more than 500 meters away from a Flock camera recorded around 43.7 violations per day, compared to 29.6 for those within 500 meters. Interestingly, we found the opposite for red-light cameras, with an average of 7.6 violations per day at nearby location adn 5.9 at locations farther away.
 We also looked at traffic violations over time to see whether there was a noticeable reduction following reported Flock camera usage. Although violations fluctuated over the years, we did not observe a clear or consistent reduction.
